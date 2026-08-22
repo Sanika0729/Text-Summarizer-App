@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📝 Text Summarizer App
 
 A fast, interactive web application for automatic text and dialogue summarization powered by **FastAPI** and a fine-tuned **T5 Transformer** model.
